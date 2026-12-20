@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.3
+
+- Atualiza o ícone e o logo do add-on com o novo logo da Ragtech no padrão do Home Assistant.
+
 ## 0.1.2
 
 - Remove espaços nas pontas de `mqtt_host` (um espaço colado impedia a conexão).
